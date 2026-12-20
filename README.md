@@ -116,8 +116,10 @@ node app.js
 ```text
 http://localhost:9999/homepage
 ```
+<img width="1902" height="1022" alt="Screenshot 2026-12-20 171402" src="https://github.com/user-attachments/assets/3d2f536a-df44-49fe-b3ae-6c3c88840bc9" />
+<img width="1907" height="1033" alt="Screenshot 2026-12-20 171423" src="https://github.com/user-attachments/assets/35bd3064-f538-406e-8174-487cabb7df0e" />
 
-## 🖼️ Screenshots
+
 
 Add your project screenshots here.
 
